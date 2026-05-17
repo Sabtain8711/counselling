@@ -46,7 +46,9 @@ export default function Chatbot() {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "Authorization": `Bearer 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`,
+          /*
+          "Authorization": `Bearer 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`,*/
+"Authorization": `Bearer ${process.env.REACT_APP_OPENROUTER_KEY}`,
           "HTTP-Referer": "http://localhost:3000",
           "X-Title": "CareerAI FYP",
         },
